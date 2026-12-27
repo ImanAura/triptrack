@@ -103,7 +103,7 @@ The trip is lost with it, since there is no copy anywhere else. Save a PDF of an
 The app is one page in [`www/`](www), without any framework, inside a small Android shell in [`android/`](android).
 
 ```bash
-node --test tests/                          # the sums
+node --test                                 # the sums
 cd android && ./gradlew assembleRelease     # the app, unsigned
 ```
 

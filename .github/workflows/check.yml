@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
 
       - name: The numbers are right
-        run: node --test tests/
+        run: node --test
 
       - name: The app builds (unsigned, the key is not here)
         working-directory: android

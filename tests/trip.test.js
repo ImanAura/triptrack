@@ -1,4 +1,4 @@
-// npm test, or: node --test tests/
+// Run with: node --test
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const Trip = require("../www/trip.js");
