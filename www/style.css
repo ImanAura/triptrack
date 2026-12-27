@@ -1740,3 +1740,65 @@ body.edit-mode #overallCard {
   font-size: 0.82rem;
   opacity: 0.75;
 }
+
+/* Browser parts older than 2020 (Android 11 without updates) know no gap between things in a row: margins instead.
+   "appearance" came in the same version as that gap, so whoever lacks the one lacks the other. */
+@supports not (appearance: none) {
+  .top > * + *,
+  .brand > * + *,
+  .top-actions > * + *,
+  .card-head > * + *,
+  .sc-top > * + *,
+  .chip > * + *,
+  .pedit > * + *,
+  .add-row > * + *,
+  .mr-main > * + *,
+  .contrib-item > * + *,
+  .manager-banner > * + *,
+  .amt-row > * + *,
+  .sc-custom-toggle > * + *,
+  .sc-split-item > * + *,
+  .res-sum > * + *,
+  .donut-legend-row > * + *,
+  .settle-row > * + *,
+  .tiny > * + *,
+  .advanced-heading > * + *,
+  .ask-row > * + * {
+    margin-left: 8px;
+  }
+  .chart-donut-wrap > * + * {
+    margin-left: 16px;
+  }
+  /* A dot before plain words, which are nothing a rule can push. */
+  .card-head h2:before,
+  .chip > .cdot,
+  .sc-split-item > .cdot,
+  .settle-row > .cdot {
+    margin-right: 8px;
+  }
+  .amt-row .pname > .cdot,
+  .bbar-name > .cdot {
+    margin-right: 8px;
+  }
+  .chips > *,
+  .mr-form > *,
+  .amt-row .pname > *,
+  .rn > *,
+  .bbar-name > *,
+  .foot-btns > * {
+    margin: 4px;
+  }
+  .sc-split > * {
+    margin: 3px 12px 3px 0;
+  }
+  .money-total > * + *,
+  .overall-hero-wrap > * + *,
+  .sum-item > * + *,
+  .donut-legend > * + * {
+    margin-top: 5px;
+  }
+  .bbar-wrap > * + *,
+  .welcome-btns > * + * {
+    margin-top: 11px;
+  }
+}
