@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">TripTrack</string>
+    <string name="report_name">Trip budget report</string>
+    <string name="no_browser">There is no browser on this phone to open that.</string>
+    <string name="no_printing">This phone cannot make a PDF.</string>
+</resources>

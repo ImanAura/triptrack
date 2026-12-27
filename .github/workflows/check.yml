@@ -1,0 +1,35 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: The numbers are right
+        run: node --test tests/
+
+      - name: The app builds (unsigned, the key is not here)
+        working-directory: android
+        run: JAVA_HOME="$JAVA_HOME_21_X64" ./gradlew --no-daemon assembleRelease lintRelease
+
+      - name: The app asks for no permission
+        run: |
+          aapt2="$(find "$ANDROID_HOME/build-tools" -name aapt2 | sort -V | tail -1)"
+          asked="$("$aapt2" dump permissions android/app/build/outputs/apk/release/*.apk | grep -v '^package:' || true)"
+          test -z "$asked" || { echo "It asks for: $asked"; exit 1; }

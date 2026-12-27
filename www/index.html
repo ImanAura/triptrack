@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f3ec" />
+    <meta name="color-scheme" content="light" />
+    <!-- Nothing from outside and nothing to outside: only the app's own files. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>TripTrack</title>
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="brand">
+          <img id="headerLogo" src="icons/icon.svg" alt="" />
+          <h1>TripTrack</h1>
+        </div>
+        <div class="top-actions">
+          <label class="currency-control">
+            <span class="sr-only">Trip currency</span>
+            <select id="currency" class="currency-select">
+              <option value="৳">৳ BDT</option>
+              <option value="$">$ USD</option>
+              <option value="€">€ EUR</option>
+              <option value="£">£ GBP</option>
+              <option value="₹">₹ INR</option>
+              <option value="₨">₨ PKR</option>
+              <option value="د.إ">د.إ AED</option>
+              <option value="﷼">﷼ SAR</option>
+              <option value="¥">¥ JPY</option>
+            </select>
+          </label>
+          <button id="editBtn" class="icon-btn" type="button" aria-label="Edit people">✎</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="card people">
+          <div class="card-head">
+            <h2>People</h2>
+            <span class="count" id="peopleCount"></span>
+          </div>
+          <div id="peopleList" class="chips"></div>
+          <div id="addPersonRow" class="add-row hide">
+            <input id="newPerson" type="text" placeholder="Name" aria-label="Name of a new person" maxlength="24" autocomplete="off" autocapitalize="words" enterkeyhint="done" />
+            <button id="addPersonBtn" class="btn small" type="button">Add</button>
+          </div>
+          <div id="editSaveRow" class="edit-save-row hide">
+            <button id="editSaveBtn" class="btn" type="button">Save</button>
+          </div>
+          <p id="peopleHint" class="hint">Tap ✎ to add or remove people, and set who manages.</p>
+        </section>
+
+        <section class="card money hide" id="moneyCard">
+          <div class="card-head">
+            <h2>Collected</h2>
+            <span class="count" id="moneyCount"></span>
+          </div>
+          <div id="moneyContent"></div>
+        </section>
+
+        <button id="addEvent" class="btn add-sc" type="button">+ Add event</button>
+        <section id="events" aria-label="Events"></section>
+
+        <section class="card overall" id="overallCard"></section>
+      </main>
+
+      <footer class="foot">
+        <div class="foot-btns">
+          <button class="tiny" id="pdfBtn" type="button">PDF</button>
+          <button class="tiny" id="settingsBtn" type="button">Settings</button>
+          <a class="tiny" href="https://imanaura.com/contact/">Report a problem</a>
+          <button class="tiny danger" id="clearBtn" type="button">Clear all data</button>
+        </div>
+        <p class="credit">
+          <a href="https://imanaura.com/">Iman Aura</a> ·
+          <a href="https://github.com/ImanAura/triptrack/blob/main/PRIVACY.md">Privacy</a><br />Made by Salman Farsi Sakib<br />Copyright © 2026
+        </p>
+        <p class="app-version">TripTrack · v2.1.0</p>
+      </footer>
+    </div>
+
+    <dialog id="settingsDialog" class="advanced-dialog" aria-labelledby="settingsTitle">
+      <div class="advanced-heading">
+        <div>
+          <p class="access-kicker">TRIPTRACK / SETTINGS</p>
+          <h2 id="settingsTitle">Settings</h2>
+        </div>
+        <button id="closeSettings" type="button" aria-label="Close">×</button>
+      </div>
+      <section class="app-update" aria-labelledby="updateTitle">
+        <h3 id="updateTitle">App version</h3>
+        <p class="app-update-version">TripTrack <b>v2.1.0</b></p>
+        <a class="btn" href="https://github.com/ImanAura/triptrack/releases/latest">Look for a new version</a>
+        <p class="app-update-note">TripTrack never goes online by itself. New versions are on its GitHub page, and installing one keeps your trip.</p>
+      </section>
+      <div class="guide-copy">
+        <h3>How it works</h3>
+        <p><b>01 / Start the group.</b> Tap the pencil to add everyone and choose the trip manager.</p>
+        <p><b>02 / Track the purse.</b> Add each contribution, then add trip events and what they cost.</p>
+        <p><b>03 / See the fair split.</b> TripTrack works out each person’s share and who still owes what.</p>
+        <p><b>04 / Pick a currency.</b> Change the symbol at the top.</p>
+        <p><b>05 / Your trip stays here.</b> Everything is saved on this phone only. No account, no sign-in, and your trip is never sent to a server. Removing the app erases the trip, so save a PDF of anything important.</p>
+        <p><b>06 / Free.</b> TripTrack is free to use, and it works offline.</p>
+      </div>
+    </dialog>
+    <div id="print-section" aria-hidden="true"></div>
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="trip.js"></script>
+    <script src="phone.js"></script>
+    <script src="app.js"></script>
+    <script src="ready.js"></script>
+  </body>
+</html>

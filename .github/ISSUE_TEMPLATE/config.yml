@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Write to Iman Aura
+    url: https://imanaura.com/contact/
+    about: No GitHub account? Use this page.
+  - name: A security problem
+    url: https://github.com/ImanAura/triptrack/security/advisories/new
+    about: Please tell us privately first.

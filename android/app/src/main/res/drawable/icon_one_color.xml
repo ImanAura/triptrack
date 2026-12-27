@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For Android's themed icons: the bill alone, its lines cut out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="820"
+    android:viewportHeight="820">
+    <group android:translateX="154" android:translateY="154">
+        <path android:fillColor="#000" android:pathData="M99.0,395.4a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM119.0,370.3a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM137.9,344.6a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM156.4,318.5a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM175.7,293.0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM197.6,269.7a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM224.6,252.8a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM255.9,247.5a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM287.8,247.5a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM318.5,238.5a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM346.1,222.4a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM370.1,201.4a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM390.7,177.0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM408.0,150.1a7,7 0,1 1,14 0a7,7 0,1 1,-14 0zM422.0,121.3a7,7 0,1 1,14 0a7,7 0,1 1,-14 0z" />
+        <path android:fillColor="#000" android:pathData="M58,420a26,26 0,1 1,52 0a26,26 0,1 1,-52 0z" />
+        <path android:fillColor="#000" android:pathData="M412,92a26,26 0,1 1,52 0a26,26 0,1 1,-52 0z" />
+        <group android:pivotX="256" android:pivotY="256" android:rotation="5">
+            <path android:fillColor="#000" android:fillType="evenOdd" android:pathData="M182,118H328A22,22 0,0 1,350 140V358A22,22 0,0 1,328 380H182A22,22 0,0 1,160 358V140A22,22 0,0 1,182 118zM200,152H276A10,10 0,0 1,276 172H200A10,10 0,0 1,200 152zM196.5,198H313.5A6.5,6.5 0,0 1,313.5 211H196.5A6.5,6.5 0,0 1,196.5 198zM196.5,228H293.5A6.5,6.5 0,0 1,293.5 241H196.5A6.5,6.5 0,0 1,196.5 228zM196.5,258H307.5A6.5,6.5 0,0 1,307.5 271H196.5A6.5,6.5 0,0 1,196.5 258zM203,320H239A13,13 0,0 1,239 346H203A13,13 0,0 1,203 320zM275,320H305A13,13 0,0 1,305 346H275A13,13 0,0 1,275 320z" />
+        </group>
+    </group>
+</vector>
