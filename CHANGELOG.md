@@ -12,3 +12,4 @@ The first TripTrack app for Android.
 **Fixed**
 
 - An event can be deleted again: its ✕ is always there to tap.
+- On older Android versions things in a row keep their distance.
